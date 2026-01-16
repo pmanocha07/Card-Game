@@ -11,9 +11,9 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		D6048AB72F1A665C00599915 /* cardGame */ = {
+		D6048AB72F1A665C00599915 /* Card Game */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = cardGame;
+			path = "Card Game";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		D6048AAC2F1A665C00599915 = {
 			isa = PBXGroup;
 			children = (
-				D6048AB72F1A665C00599915 /* cardGame */,
+				D6048AB72F1A665C00599915 /* Card Game */,
 				D6048AB62F1A665C00599915 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -61,7 +61,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				D6048AB72F1A665C00599915 /* cardGame */,
+				D6048AB72F1A665C00599915 /* Card Game */,
 			);
 			name = cardGame;
 			packageProductDependencies = (
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = D6048AB02F1A665C00599915 /* Build configuration list for PBXProject "cardGame" */;
+			buildConfigurationList = D6048AB02F1A665C00599915 /* Build configuration list for PBXProject "Card Game" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -309,7 +309,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		D6048AB02F1A665C00599915 /* Build configuration list for PBXProject "cardGame" */ = {
+		D6048AB02F1A665C00599915 /* Build configuration list for PBXProject "Card Game" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				D6048ABE2F1A665E00599915 /* Debug */,
